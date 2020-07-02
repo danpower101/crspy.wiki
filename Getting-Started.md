@@ -64,8 +64,7 @@ import crspy
 
 crspy.initial()
 ```
-
-This will then write the folder structure and an example meta_data.csv file that will be used to store site descriptors that are used in processing neutron data to soil moisture estimates. This will create a data folder in which the structure will look like follows:
+This will create a data folder, the structure of this folder is:
 
 ```
 ├───data
@@ -87,5 +86,3 @@ This will then write the folder structure and an example meta_data.csv file that
 ```
 
 It will also write a base `meta_data.csv` file which should be filled in as described in the Meta Data section.
-
-
