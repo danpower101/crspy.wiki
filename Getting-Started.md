@@ -42,7 +42,7 @@ In the cloned repository there will be a file named `name_list.py`. This file is
 
 When you process data within crspy it is important to import this dictionary along with any packages you need using:
 
-```
+```python
 from name_list import nld
 ```
 
