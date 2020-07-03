@@ -58,11 +58,12 @@ Once the above step has been done we can initialise the working directory
 
 Run the following code from within the working directory in your Python IDE:
 
-```
+```python
 from name_list import nld
 import crspy
 
-crspy.initial()
+wd = nld['defaultdir']
+crspy.initial(wd)
 ```
 This will create a data folder, the structure of this folder is:
 
