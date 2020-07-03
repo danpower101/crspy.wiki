@@ -6,7 +6,7 @@ Not all sites have all the necessary in-situ measurements of external variables 
 
 A full documentation on the ERA5-Land dataset can be found [here](https://confluence.ecmwf.int/display/CKB/ERA5-Land%3A+data+documentation)
 
-It is a reanalysis dataset that spans the globe at 9km spatial resolution and 1 hour temporal resolution. It is a reanalysis dataset provided by the European Centre for Medium-Range Weather Forecasts (ECMWF). It is described as:
+It is a reanalysis dataset that spans the globe at 9km spatial resolution and 1 hour temporal resolution. It is provided by the European Centre for Medium-Range Weather Forecasts (ECMWF) and described as:
 
 > Reanalysis combines model data with observations from across the world  into a globally complete and consistent dataset using the laws of  physics.
 
