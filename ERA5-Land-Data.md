@@ -120,3 +120,7 @@ crspy.era5landnetcdf(years, months, tol, loadname, savename)
 ```
 
 We will now have a netcdf file for era5-land variables for the 3 years we wanted. These can be appended to sites now if required and used for analysis. For example, if you have a `USA_SITE_001` this will be the name of the slice for its data in the netcdf. 
+
+#### **Top Tip**
+
+When downloading ERA5-Land data the bottleneck is on the cdsapi servers. They allow you to run **5** concurrent requests on the server however. If you open 5 kernels in your Python IDE, split the data into 5 batches and run them at the same time, it will download in around 6-7 hours as opposed to 36 hours!
