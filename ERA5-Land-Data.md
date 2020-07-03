@@ -1,6 +1,6 @@
 # **ERA5-Land Data**
 
-Not all sites have all the necessary in-situ measurements of external variables available, in order to correct for all the currently known factors. The solution to this was to identify a global product that spans the spatial and temporal extent of the CRNS networks around the world. ERA5-Land data does just that. There are some steps required to get the data from the server into a format for use in crspy. The tools have been provided in crspy to do this however.
+Not all sites have all the necessary in-situ measurements of external variables available, in order to correct for all the currently known factors. The solution to this was to identify a global product that spans the spatial and temporal extent of the CRNS networks around the world. ERA5-Land data does just that. There are some steps required to get the data from the server into a format for use in crspy. The tools have been provided in crspy to do this.
 
 ### **Data description**
 
@@ -25,7 +25,7 @@ There is a lot of possible data to download and a user can adapt any scripts to 
 
 ## **The data collection process**
 
-#### **Setting up your environment**
+### **Setting up your environment**
 
 To access the data you will need an account -  [register here](https://cds.climate.copernicus.eu/user/register)
 
@@ -50,7 +50,7 @@ In a MacOS environment in `~/.cdsapirc`
 
 Once this is done you will be able to use the `cdsapi` python tool to download data - as these credentials are used to confirm you are registered. 
 
-#### **Downloading the data**
+### **Downloading the data**
 
 The cdsapi can be slow to provide data. It has a limit on data points rather than overall size. Due to this we need to download data month by month. Crspy has a function to do this all automatically. Be aware however that for 10 years of data it can take ~36 hours to download all of it (see tips for ways to reduce this below). 
 
@@ -90,7 +90,7 @@ Running the above code will start a loop that downloads the data month by month 
 
 
 
-#### **Sorting the data**
+### **Sorting the data**
 
 Once downloaded you will have a folder full of netcdf files. To make these manageable we will extract the grid points we need for each site and save them into another netcdf. This means we can save storage space. 
 
@@ -121,6 +121,6 @@ crspy.era5landnetcdf(years, months, tol, loadname, savename)
 
 We will now have a netcdf file for era5-land variables for the 3 years we wanted. These can be appended to sites now if required and used for analysis. For example, if you have a `USA_SITE_001` this will be the name of the slice for its data in the netcdf. 
 
-#### **Top Tip**
+### **Top Tip**
 
 When downloading ERA5-Land data the bottleneck is on the cdsapi servers. They allow you to run **5** concurrent requests on the server however. If you open 5 kernels in your Python IDE, split the data into 5 batches and run them at the same time, it will download in around 6-7 hours as opposed to 36 hours!
