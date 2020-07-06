@@ -37,7 +37,7 @@ Before processing data it is required to prepare your working environment. This 
 
 Once the preliminary steps have been completed the timeseries data can be processed
 
-[**Processing Data**](tbc) 
+[**Processing Data**](https://github.com/danpower101/crspy/wiki/Processing-the-data) 
 
 
 
