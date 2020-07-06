@@ -9,16 +9,6 @@ This tool can process Cosmic Ray Neutron Sensor data into soil moisture estimate
 ## Motivation
 Cosmic-Ray Neutron Sensors measure fast neutrons, which after corrections and calibration, can be used to estimate field scale soil moisture. Sensors are located around the world and have been used for upwards of ten years giving a valuable source of information for hydrologists and beyond. Important improvements have been discovered in that time but may not have been implemented on historical data. This tool is designed to allow changes in processing and calibration to be easily implemented on data from around the globe, giving a uniform method in processing soil moisture estimates. This will allow effective analysis for Hydrological applications. 
 
-## Features
-The main features are general tidying, calibration and processing of CRNS data. Improvements will include automatic figures. 
-
-- Tidy formatting of data
-- Calibration with the new methodology of Schrön et al., (2017)
-- Correction for Pressure (including mass attenuation length calc), Humidity, Solar intenisty and Above Ground Biomass.
-- Quality Analysis module that allows users to identify issues with the data
-- Output of hourly soil moisture estimates along with estimated error and running mean
-- (WIP) Informative figures and analysis. 
-
 # **Contents**
 
 [**About**](https://github.com/danpower101/crspy/wiki/About)
