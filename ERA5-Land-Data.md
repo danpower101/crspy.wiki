@@ -123,4 +123,4 @@ We will now have a netcdf file for era5-land variables for the 3 years we wanted
 
 ### **Top Tip**
 
-When downloading ERA5-Land data the bottleneck is on the cdsapi servers. They allow you to run **5** concurrent requests on the server however. If you open 5 kernels in your Python IDE, split the data into 5 batches and run them at the same time, it will download in around 6-7 hours as opposed to 36 hours!
+When downloading ERA5-Land data the bottleneck is on the cdsapi servers. They allow you to run **5** concurrent requests on the server however. If you open 5 kernels in your Python IDE, split the data into 5 batches and run them at the same time. For example, downloading 10 years of data as above - it will download in around 6-7 hours as opposed to 36 hours!
