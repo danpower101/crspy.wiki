@@ -55,7 +55,7 @@ When setting up your working directory the folder structure is written out for y
 
 [**Description of folders**](tbc)
 
-[**Description of outputs**](tbc)
+[**Description of outputs**](https://github.com/danpower101/crspy/wiki/Outputs)
 
 
 
