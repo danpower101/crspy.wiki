@@ -71,6 +71,8 @@ Calibration data is provided and should be copied from the cloned repository to 
 
 Raw data is provided and should be copied from the cloned repository to the `data/crns_data/raw` folder. 
 
+### **Setting up CDS-API for Python**
+
 It is also **important** to set up your computer to use the cds-api from within Python - this is described [here](https://github.com/danpower101/crspy/wiki/ERA5-Land-Data#setting-up-your-environment)
 
 ### **Downloading additional data**
