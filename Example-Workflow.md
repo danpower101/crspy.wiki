@@ -61,7 +61,11 @@ The next step is preparing the folders with the required data. Examples are prov
 
 For the purposes of this workflow there is an example `meta_data.csv` pre-filled out with the meta_data for the example data. This can be found in the `crspy/data`folder in the downloaded crspy repository. 
 
-The process to download ERA5-Land is time consuming. The documentation explains this process in greater detail [here](https://github.com/danpower101/crspy/wiki/ERA5-Land-Data), for this workflow, a pre-prepared netcdf example is given. This should be copied into the `data/era5land` folder. 
+The process to download ERA5-Land is time consuming. The documentation explains this process in greater detail [here](https://github.com/danpower101/crspy/wiki/ERA5-Land-Data), for this workflow, a pre-prepared netcdf example is given. This should be copied into the `data/era5land` folder.
+
+Once you have copied the ERA5-Land data into the `data/era5land` folder you will need to change a variable in the `name_list.py` file. Here you will change the `era5_filenam` variable to match the name of the ERA5-Land netcdf. Here this would be:
+
+`era5_filename = "example_era5land"`
 
 Calibration data is provided and should be copied from the cloned repository to the `data/calibration_data/` folder.
 
