@@ -88,18 +88,18 @@ If the cds-api has been correctly set up this will download a global map for eac
 
 Take a quick coffee break whilst they download...
 
-### **Fill in the meta_data table**
+### **Fill in the metadata table**
 
-At this point we are ready to fill in the meta_data table. This is done with a single function that takes as it's input our `meta_data.csv` and outputs a filled `meta_data.csv`. It also saves the table to the data directory. Some of the data is taken from the pre-downloaded data and some is directly accessed from APIs. 
+At this point we are ready to fill in the meta_data table. This is done with a single function that takes as it's input our `metadata.csv` and outputs a filled `metadata.csv`. It also saves the table to the data directory. Some of the data is taken from the pre-downloaded data and some is directly accessed from APIs. 
 
 ```python
 import pandas as pd # pandas is needed to read in the csv
 
-# Read in the meta_data.csv file using pandas
-meta = pd.read_csv(nld['defaultdir']+"/data/meta_data.csv")
+# Read in the metadata.csv file using pandas
+meta = pd.read_csv(nld['defaultdir']+"/data/metadata.csv")
 
 # Run the function
-meta = crspy.fill_meta_data(meta)
+meta = crspy.fill_metadata(meta)
 ```
 
 Due to the size of the downloaded files you may wish to delete the netcdf files in `data/global_biomass_netcdf` and `data/land_cover_data`. The values have been extracted for the sites and placed into the `meta_data.csv` so will not be required until new sites are added.
