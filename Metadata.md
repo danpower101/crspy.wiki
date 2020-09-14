@@ -1,6 +1,6 @@
 # **Metadata**
 
-When processing raw data to get soil moisture estimates, there is a need for site specific descriptors of some variables. For example, bulk density of the soil (g/cm^3) is required to obtain volumetric soil moisture estimates. These static values are stored in the `meta_data.csv` file. 
+When processing raw data to get soil moisture estimates, there is a need for site specific descriptors of some variables. For example, bulk density of the soil (g/cm^3) is required to obtain volumetric soil moisture estimates. These static values are stored in the `metadata.csv` file. 
 
 Some values will need to be inputted manually by the user. In the below table these are any with a "Yes" for "Required at start?" column. Other values will be written during the running of the tool - obtained from various global datasets. 
 
