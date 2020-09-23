@@ -65,7 +65,7 @@ When setting up your working directory the folder structure is written out for y
 
 ### **Additional Information**
 
-[**References**](tbc)
+[**References**](https://github.com/danpower101/crspy/wiki/References)
 
 ## License
 MIT License
