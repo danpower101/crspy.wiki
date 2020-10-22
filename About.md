@@ -4,7 +4,7 @@
 
 #### **What is crspy?**
 
-It stands for **c**osmic **r**ay ­­**s**ensor **py**thon tool. Cosmic Ray Sensors (CRNS) are a technique of estimating field scale soil moisture by detecting Neutrons generated from Cosmic-Rays (see references such as - Zreda et al., 2012, Hawdon et al., 2014). 
+It stands for **c**osmic **r**ay neutron ­­**s**ensor **py**thon tool. Cosmic Ray Neutron Sensors (CRNS) are a technique of estimating field scale soil moisture by detecting Neutrons generated from Cosmic-Rays (see references such as - Zreda et al., 2012, Hawdon et al., 2014). 
 
 A CRNS has a tube connected to it which will detect when a fast neutron, which originate from Cosmic-Rays, passes through it. Fast neutrons are slowed down when they encounter Hydrogen atoms more so than other elements. With this knowledge we can estimate field scale soil moisture with these instruments. For a more complete description please refer to the above referenced literature which outlines the technology in much greater detail.
 
