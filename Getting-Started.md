@@ -87,3 +87,11 @@ This will create a data folder, the structure of this folder is:
 ```
 
 It will also write a base `meta_data.csv` file which should be filled in as described in the Meta Data section.
+
+#### **nmdb_stations**
+
+If you wish to have the option to use the intensity correction where the station with the nearest cut-off ridgidity is used as opposed to using Jungrfraujoch with an additional correction (RcCorr) then you need to move the file `nmdb_stations.csv` into the data folder of you working directory. This is a list of station codes and their respective GV based on the information on NMDB.eu. With this you can now turn on:
+
+`intentype = "nearestGV"`
+
+when processing the data (see [**Processing Data**](https://github.com/danpower101/crspy/wiki/Processing-the-data) ) . The default is to use the Jungfraujoch station with the additioanl correction.
