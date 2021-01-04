@@ -1,12 +1,12 @@
 # Cosmic-Ray Sensor PYthon tool (crspy)
-This tool can process Cosmic Ray Sensor data into soil moisture estimates. It is based on research conducted by many individuals and groups (see references). It is part of a PhD project by Daniel Power funded by the Water Informatics, Science and Engineering (WISE CDT) at the University of Bristol - ESPRC Funding EP/L016214/1
+This tool can process Cosmic Ray Sensor data into soil moisture estimates. It is based on research conducted by many individuals and groups (see references). It is part of a PhD project by Daniel Power supervised by Rafael Rosolem and Miguel Rico-Ramirez, funded by the Water Informatics, Science and Engineering (WISE CDT) at the University of Bristol - ESPRC Funding EP/L016214/1
 
 Please note: this is a work in progress that is being updated regularly, so bugs or issues may be found. If you have any issues with crspy please do get in touch daniel.power@bristol.ac.uk
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![Python](https://img.shields.io/badge/python-v3.7+-blue.svg)
 ![Contributions welcome](https://img.shields.io/badge/contributions-welcome-orange.svg)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License](https://img.shields.io/badge/license-LGPL--3.0-green)](https://github.com/danpower101/crspy/blob/master/LICENSE)
 
 ## Motivation
 Cosmic-Ray Neutron Sensors measure fast neutrons, which after corrections and calibration, can be used to estimate field scale soil moisture. Sensors are located around the world and have been used for upwards of ten years giving a valuable source of information for hydrologists and beyond. Important improvements have been discovered in that time but may not have been implemented on historical data. This tool is designed to allow changes in processing and calibration to be easily implemented on data from around the globe, giving a uniform method in processing soil moisture estimates. This will allow effective analysis for Hydrological applications. 
@@ -70,8 +70,8 @@ When setting up your working directory the folder structure is written out for y
 [**References**](https://github.com/danpower101/crspy/wiki/References)
 
 ## License
-MIT License
-MIT © [D. Power](2020)
+GNU GPLv3
+GNU GPLv3 © [D. Power, R Rosolem, M Rico-Ramirez](2020-2021)
 
 
 <p align="center"> <img width=20% src="https://github.com/danpower101/The_CRNS_Process/blob/master/Images/University_of_Bristol_logo.png">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width=20% src="https://github.com/danpower101/The_CRNS_Process/blob/master/Images/WISECDTlogo.png">
