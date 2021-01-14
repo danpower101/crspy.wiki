@@ -16,6 +16,6 @@ If you have data that does not follow the "standard" format it would need to be 
 | PROFILE   | int                      | Integer to differentiate profiles. A profile being a single core. The core could then have multiple "layers". |
 | LOC_rad   | meters                   | Distance from the sensor for each sample in meters.          |
 | DEPTH_AVG | cm                       | The depth of the soil sample for each layer. Taken as the mid point of the layer. |
-| SWV       | (%)                      | The volumetric soil moisture of the sample. Given as a percent; i.e. 50% not 0.5 |
+| SWV       | (%)                      | The volumetric soil moisture of the sample. Should be given as decimal (i.e. 0.3). If it is given as a numeric percent (e.g. 30%) crspy will attempt to identify this and convert to decimal |
 
 If you have more than a single day of calibration data, place all data in the same table. The n0_calibration function will identify that there are numerous days and complete calibration on each day. 
