@@ -24,15 +24,12 @@ The first step is preparing the data:
 
 Once prepared we correct neutron counts for external factors:
 
-* Correct for Atmospheric Water Vapour
-  
+* Correct for Atmospheric Water Vapour  
 * Correct for Pressure
 * Correct for Above Ground Biomass
-* Correct for Solar Intensity
+* Correct for incoming Cosmic-ray intensity
 * Creates a corrected MOD based on above factors
 * Creates an error column based on Poisson statistics
-
-Click [here](tbc) for an in depth view of these correction steps.
 
 
 
