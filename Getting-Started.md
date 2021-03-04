@@ -40,6 +40,8 @@ In the cloned repository there will be a file named `name_list.py`. This file is
 
 `defaultdir = "~/user/cosmos_analysis"`
 
+NOTE: careful of your slashes here, ensure they are forward ('/') and not back ('\\')
+
 When you process data within crspy it is important to import this dictionary along with any packages you need using:
 
 ```python
@@ -51,6 +53,8 @@ Then if you want to call the defaultdir you would use:
 ```
 nld['defaultdir']
 ```
+
+
 
 #### **Initialise the Working Directory**
 
