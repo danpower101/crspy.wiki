@@ -16,8 +16,8 @@ Some values will need to be inputted manually by the user. In the below table th
 | ELEV             | m           | Elevation above sea level of site                            | Yes                |
 | TIMEZONE         | -           | Timezone of the site                                         | No                 |
 | GV               | gv          | Cutoff Rigidity of site                                      | Yes                |
-| LW               | %           | Lattice Water from site specific calibration data            | Yes                |
-| SOC              | %           | Soil Organic Carbon from site specific calibration data      | Yes                |
+| LW               | % (0:1)           | Percent Lattice Water from site specific calibration data (as a number between 0 and 1)            | Yes                |
+| SOC              | % (0:1)          | Percent Soil Organic Carbon from site specific calibration data (as a number between 0 and 1)      | Yes                |
 | BD               | g/cm3       | Bulk Density from site specific calibration data             | Yes                |
 | N0               | -           | Theoretic maximum neutron count for site (dry conditions), calculated in tool and written. | No                 |
 | AGBWEIGHT        | kg/m2       | Live woody above ground biomass estimates from ECMWF biomass data | No                 |
