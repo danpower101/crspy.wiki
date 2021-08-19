@@ -83,10 +83,14 @@ variables = [
 			]
 savename = "First_batch"
 
-crspy.era5landdl(area, years, months, variables, savename)
+crspy.era5landdl(area, years, months, variables, savename, customloc=None)
 ```
 
 Running the above code will start a loop that downloads the data month by month as a netcdf. This data will be stored in `defaultdir/data/era5land/store/`
+
+`customloc` is an optional input. The default setting is `None` and it will save into the address above. If changed into a string it will provide crspy with a custom file location to save to (e.g. an external drive). An example could be:
+
+`crspy.era5landdl(area, years, months, variables, savename, customloc="D:/externaldrive/era5landdata/")`
 
 
 
@@ -123,4 +127,4 @@ We will now have a netcdf file for era5-land variables for the 3 years we wanted
 
 ### **Top Tip**
 
-When downloading ERA5-Land data the bottleneck is on the cdsapi servers. They allow you to run **5** concurrent requests on the server however. If you open 5 kernels in your Python IDE, split the data into 5 batches and run them at the same time. For example, downloading 10 years of data as above - it will download in around 6-7 hours as opposed to 36 hours!
+When downloading ERA5-Land data the bottleneck is on the cdsapi servers. They allow you to run **2** concurrent requests on the server however. If you open 2 kernels in your Python IDE, split the data into 2 batches and run them at the same time. This will speed things up.
