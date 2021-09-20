@@ -4,7 +4,7 @@ This tool has been written primarily around the COSMOS-USA data. This means that
 
 For example, go to http://cosmos.hwr.arizona.edu/Probes/StationDat/046/calib.php if you click the scissors on the table, and select tab delimited table and copy this into excel, this would work fine within the tool. It will change the column names by default.
 
-The naming also has to follow a convention as the timeseries data does, here we save as a `.csv` file. This is `Calib_"COUNTRY"_Site_"SITENUM"`. So if we had a `COUNTRY: UK` and `SITENUM: 101` the calibration data would be saved as `Calib_UK_Site_101.csv` 
+The naming also has to follow a convention as the timeseries data does, here we save as a `.csv` file. This is `Calib_"COUNTRY"_SITE_"SITENUM"`. So if we had a `COUNTRY: UK` and `SITENUM: 101` the calibration data would be saved as `Calib_UK_SITE_101.csv` 
 
 ### **None standard calibration data**
 
